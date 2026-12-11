@@ -23,6 +23,7 @@ namespace Tyuiu.MengAV.Sprint6.Task5.V4.Lib
 
                     return value;
                 })
+                .Where(value => Math.Abs(value - Math.Round(value)) < 1e-9)
                 .ToArray();
         }
     }
