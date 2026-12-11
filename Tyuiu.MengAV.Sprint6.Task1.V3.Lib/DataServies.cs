@@ -24,8 +24,7 @@ namespace Tyuiu.MengAV.Sprint6.Task1.V3.Lib
                 }
                 else
                 {
-                    values[i] = 5 - 3.0 * x
-                                + (1 + Math.Sin(x)) / denominator;
+                    values[i] = Math.Round((5 - 3.0 * x + (1 + Math.Sin(x)) / denominator), 2);
                 }
             }
 
