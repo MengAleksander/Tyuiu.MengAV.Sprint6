@@ -13,13 +13,10 @@ namespace Tyuiu.MengAV.Sprint6.Task3.V14.Lib
             int columns = matrix.GetLength(1);
             int[,] result = (int[,])matrix.Clone();
 
-            for (int row = 0; row < rows; row++)
+            for (int column = 0; column < columns; column++)
             {
-                for (int column = 0; column < columns; column++)
-                {
-                    if (result[row, column] % 2 == 0)
-                        result[row, column] = 0;
-                }
+                if (result[1, column] % 2 == 0)
+                    result[1, column] = 0;
             }
 
             return result;
