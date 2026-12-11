@@ -40,5 +40,10 @@ namespace Tyuiu.MengAV.Sprint6.Task2.V11
 
             textBoxRez_MAV.Text = result.ToString();
         }
+
+        private void buttonHelp_MAV_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Таск выполнил Менг А.В. группа ПИНб-26-1", "Сообщение авторства", MessageBoxButtons.OK);
+        }
     }
 }
