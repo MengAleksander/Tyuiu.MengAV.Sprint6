@@ -2,6 +2,7 @@
   <Folder Name="/Content/">
     <File Path="Cap.txt" />
     <File Path="InPutDataFileTask5V4.txt" />
+    <File Path="InPutFileTask6V9.txt" />
     <File Path="OutPutFileTask4V9.txt" />
   </Folder>
   <Folder Name="/Task0/">
@@ -34,6 +35,10 @@
     <Project Path="Tyuiu.MengAV.Sprint6.Task5.V4.Test/Tyuiu.MengAV.Sprint6.Task5.V4.Test.csproj" Id="1f76ebd1-232c-49ba-b891-e5fa284ac415" />
     <Project Path="Tyuiu.MengAV.Sprint6.Task5.V4/Tyuiu.MengAV.Sprint6.Task5.V4.csproj" Id="bc2ebb69-5a52-4719-bd20-c82b54093788" />
   </Folder>
-  <Folder Name="/Task6/" />
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.MengAV.Sprint6.Task6.V9.Lib/Tyuiu.MengAV.Sprint6.Task6.V9.Lib.csproj" Id="8ad87e72-f0de-44aa-9d28-ddc3723e579a" />
+    <Project Path="Tyuiu.MengAV.Sprint6.Task6.V9.Test/Tyuiu.MengAV.Sprint6.Task6.V9.Test.csproj" Id="4147efa3-714d-4162-aa54-5c2530d6441a" />
+    <Project Path="Tyuiu.MengAV.Sprint6.Task6.V9/Tyuiu.MengAV.Sprint6.Task6.V9.csproj" Id="dd143ebe-2d0e-43d6-9842-865019b8c07e" />
+  </Folder>
   <Folder Name="/Task7/" />
 </Solution>
