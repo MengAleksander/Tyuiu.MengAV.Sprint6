@@ -24,7 +24,7 @@ namespace Tyuiu.MengAV.Sprint6.Task6.V9.Test
                 string result = ds.CollectTextFromFile(path);
 
                 Assert.AreEqual("DvbkNN MPO GEzUiEPbamDblZ",result);
-            }
+            } 
             finally
             {
                 File.Delete(path);

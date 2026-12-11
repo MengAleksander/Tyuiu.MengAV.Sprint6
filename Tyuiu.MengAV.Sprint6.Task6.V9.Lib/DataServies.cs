@@ -9,7 +9,7 @@ namespace Tyuiu.MengAV.Sprint6.Task6.V9.Lib
             if (!File.Exists(path))
                 throw new FileNotFoundException("Файл не найден.", path);
 
-            return string.Join(" ", File
+            return string.Join(" ", File 
                     .ReadAllLines(path)
                     .Select(line => line.Split((char[])null, StringSplitOptions.RemoveEmptyEntries))
                     .Where(words => words.Length > 0)

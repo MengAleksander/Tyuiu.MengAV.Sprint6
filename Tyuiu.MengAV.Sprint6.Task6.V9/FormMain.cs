@@ -20,7 +20,7 @@ namespace Tyuiu.MengAV.Sprint6.Task6.V9
             if (openFileDialog_MAV.ShowDialog() != DialogResult.OK)
                 return;
 
-            try
+            try 
             {
                 string path = openFileDialog_MAV.FileName;
 
