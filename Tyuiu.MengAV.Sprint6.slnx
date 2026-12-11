@@ -2,7 +2,11 @@
   <Folder Name="/Content/">
     <File Path="Cap.txt" />
   </Folder>
-  <Folder Name="/Task0/" />
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.MengAV.Sprint6.Task0.V29.Lib/Tyuiu.MengAV.Sprint6.Task0.V29.Lib.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint6.Task0.V29.Test/Tyuiu.MengAV.Sprint6.Task0.V29.Test.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint6.Task0.V29/Tyuiu.MengAV.Sprint6.Task0.V29.csproj" Id="eee3b34d-fed4-4fd3-a06a-3b3989eeccd6" />
+  </Folder>
   <Folder Name="/Task1/" />
   <Folder Name="/Task2/" />
   <Folder Name="/Task3/" />
