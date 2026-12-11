@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/Content/">
     <File Path="Cap.txt" />
+    <File Path="OutPutFileTask4V9.txt" />
   </Folder>
   <Folder Name="/Task0/">
     <Project Path="Tyuiu.MengAV.Sprint6.Task0.V29.Lib/Tyuiu.MengAV.Sprint6.Task0.V29.Lib.csproj" />

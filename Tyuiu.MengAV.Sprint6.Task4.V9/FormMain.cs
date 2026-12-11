@@ -56,7 +56,7 @@ namespace Tyuiu.MengAV.Sprint6.Task4.V9
 
             textBoxRez_MAV.Text = output.ToString();
 
-            string filePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"OutPutFileTask4V9.txt");
+            string filePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"../../../../OutPutFileTask4V9.txt");
 
             File.WriteAllText(filePath, output.ToString(), Encoding.UTF8);
         }
