@@ -7,7 +7,11 @@
     <Project Path="Tyuiu.MengAV.Sprint6.Task0.V29.Test/Tyuiu.MengAV.Sprint6.Task0.V29.Test.csproj" />
     <Project Path="Tyuiu.MengAV.Sprint6.Task0.V29/Tyuiu.MengAV.Sprint6.Task0.V29.csproj" Id="eee3b34d-fed4-4fd3-a06a-3b3989eeccd6" />
   </Folder>
-  <Folder Name="/Task1/" />
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.MengAV.Sprint6.Task1.V3.Lib/Tyuiu.MengAV.Sprint6.Task1.V3.Lib.csproj" Id="3098de14-15e8-4d44-94fd-abaf647b4b82" />
+    <Project Path="Tyuiu.MengAV.Sprint6.Task1.V3.Test/Tyuiu.MengAV.Sprint6.Task1.V3.Test.csproj" Id="23d9720d-b4db-485c-b57e-2dcf8672c880" />
+    <Project Path="Tyuiu.MengAV.Sprint6.Task1.V3/Tyuiu.MengAV.Sprint6.Task1.V3.csproj" Id="2c654926-e57e-4756-956d-56186d78b2d0" />
+  </Folder>
   <Folder Name="/Task2/" />
   <Folder Name="/Task3/" />
   <Folder Name="/Task4/" />

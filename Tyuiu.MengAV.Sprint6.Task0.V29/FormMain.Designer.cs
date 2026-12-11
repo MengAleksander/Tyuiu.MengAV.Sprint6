@@ -143,7 +143,7 @@
             buttonHelp_MAV.TabIndex = 4;
             buttonHelp_MAV.Text = "?";
             buttonHelp_MAV.UseVisualStyleBackColor = false;
-            buttonHelp_MAV.Click += this.buttonHelp_MAV_Click;
+            buttonHelp_MAV.Click += buttonHelp_MAV_Click;
             // 
             // FormMain
             // 
